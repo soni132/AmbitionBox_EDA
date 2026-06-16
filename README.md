@@ -82,26 +82,11 @@ Insight:
 - Seaborn
 - BeautifulSoup
   
-## Project Structure 
-
-AmbitionBox_EDA/
-│
-├── data/
-│   └── companies.csv
-│
-├── notebooks/
-│   └── AmbitionBox_EDA.ipynb
-│
-├── README.md
-│
-└── requirements.txt
 
 
 
 
-├── notebooks/
- └── AmbitionBox_EDA.ipynb
-│
-├── README.md
+
+
 
 
